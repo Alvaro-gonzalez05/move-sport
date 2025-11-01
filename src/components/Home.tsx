@@ -9,18 +9,18 @@ export function Home({ onNavigate }: HomeProps) {
   const collections = [
     {
       title: 'Yoga & Pilates',
-      image: 'https://i.pinimg.com/originals/1f/96/35/1f96354fb52e567958e8d2d753e6413d.jpg',
+      image: 'https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHlvZ2ElMjB3b3Jrb3V0fGVufDF8fHx8MTc2MDExMzI5MHww&ixlib=rb-4.1.0&q=80&w=1080',
       category: 'yoga'
     },
     {
       title: 'Running',
-      image: 'https://i.pinimg.com/originals/f3/a6/d8/f3a6d899c3d6a8625b475ad802a36b16.jpg',
+      image: 'https://images.unsplash.com/photo-1483721310020-03333e577078?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHJ1bm5pbmclMjBvdXRkb29yfGVufDF8fHx8MTc2MDExMzI5MXww&ixlib=rb-4.1.0&q=80&w=1080',
       category: 'running'
     },
     {
-      title: 'Gym',
-      image: 'https://i.pinimg.com/originals/a6/0c/b7/a60cb75d9631730679c6ce90b747f197.jpg',
-      category: 'gym'
+      title: 'Studio',
+      image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmZW1pbmluZSUyMGF0aGxldGljJTIwd2VhcnxlbnwxfHx8fDE3NjAxMTMyOTB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+      category: 'studio'
     }
   ];
 
@@ -30,7 +30,7 @@ export function Home({ onNavigate }: HomeProps) {
       <section className="relative h-[calc(100vh-5rem)] sm:h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-transparent z-10" />
         <ImageWithFallback
-          src="https://i.pinimg.com/originals/44/bf/ee/44bfee647ec332de43eb04d0762ad110.jpg"
+          src="https://images.unsplash.com/photo-1661241147413-0ec0749ac917?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhdGhsZXRpYyUyMHdvbWFuJTIwcnVubmluZ3xlbnwxfHx8fDE3NjAwMzE5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080"
           alt="Hero"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -97,7 +97,7 @@ export function Home({ onNavigate }: HomeProps) {
       {/* Featured Banner */}
       <section className="relative h-[400px] sm:h-[500px] overflow-hidden">
         <ImageWithFallback
-          src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.0.3&q=80&w=1080"
+          src="https://images.unsplash.com/photo-1643622782660-30dedcd8d75a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjbG90aGluZyUyMGFwcGFyZWx8ZW58MXx8fHwxNzYwMTExNTM5fDA&ixlib=rb-4.1.0&q=80&w=1080"
           alt="Featured"
           className="absolute inset-0 w-full h-full object-cover"
         />

@@ -26,15 +26,6 @@ export function Header({ currentPage, onNavigate, cartItemsCount = 0 }: HeaderPr
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
             <button
-              onClick={() => onNavigate('home')}
-              className={`transition-all hover:text-[#C8FF4D] ${
-                currentPage === 'home' ? 'text-[#C8FF4D]' : 'text-[#222222]'
-              }`}
-              style={{ fontWeight: 600 }}
-            >
-              Collections
-            </button>
-            <button
               onClick={() => onNavigate('catalog')}
               className={`transition-all hover:text-[#C8FF4D] ${
                 currentPage === 'catalog' ? 'text-[#C8FF4D]' : 'text-[#222222]'
@@ -42,6 +33,15 @@ export function Header({ currentPage, onNavigate, cartItemsCount = 0 }: HeaderPr
               style={{ fontWeight: 600 }}
             >
               Shop
+            </button>
+            <button
+              onClick={() => onNavigate('home')}
+              className={`transition-all hover:text-[#C8FF4D] ${
+                currentPage === 'home' ? 'text-[#C8FF4D]' : 'text-[#222222]'
+              }`}
+              style={{ fontWeight: 600 }}
+            >
+              Collections
             </button>
           </nav>
 
@@ -80,16 +80,6 @@ export function Header({ currentPage, onNavigate, cartItemsCount = 0 }: HeaderPr
           <nav className="flex flex-col p-4 gap-4">
             <button
               onClick={() => {
-                onNavigate('home');
-                setMobileMenuOpen(false);
-              }}
-              className="text-left py-2 hover:text-[#C8FF4D] transition-colors"
-              style={{ fontWeight: 600 }}
-            >
-              Collections
-            </button>
-            <button
-              onClick={() => {
                 onNavigate('catalog');
                 setMobileMenuOpen(false);
               }}
@@ -97,6 +87,16 @@ export function Header({ currentPage, onNavigate, cartItemsCount = 0 }: HeaderPr
               style={{ fontWeight: 600 }}
             >
               Shop
+            </button>
+            <button
+              onClick={() => {
+                onNavigate('home');
+                setMobileMenuOpen(false);
+              }}
+              className="text-left py-2 hover:text-[#C8FF4D] transition-colors"
+              style={{ fontWeight: 600 }}
+            >
+              Collections
             </button>
           </nav>
         </div>

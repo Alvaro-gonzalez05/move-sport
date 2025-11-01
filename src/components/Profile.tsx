@@ -12,8 +12,8 @@ const ORDERS = [
     total: 218,
     status: 'Delivered',
     items: [
-      { name: 'Yellow Set', image: 'https://i.pinimg.com/originals/4d/ac/68/4dac68e6a03480e00e205824328d8462.jpg' },
-      { name: 'Performance Gym Set', image: 'https://i.pinimg.com/originals/47/6e/42/476e42f85fdfe39644a5038b0ff5b251.jpg' },
+      { name: 'Performance Leggings', image: 'https://images.unsplash.com/photo-1640262653851-103cbaf802d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhdGhsZXRpYyUyMGxlZ2dpbmdzfGVufDF8fHx8MTc2MDExMTUzOXww&ixlib=rb-4.1.0&q=80&w=1080' },
+      { name: 'Technical Hoodie', image: 'https://images.unsplash.com/photo-1622866654030-fb0958200023?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBqYWNrZXQlMjBob29kaWV8ZW58MXx8fHwxNzYwMTExNTQwfDA&ixlib=rb-4.1.0&q=80&w=1080' },
     ]
   },
   {
@@ -22,7 +22,7 @@ const ORDERS = [
     total: 159,
     status: 'Delivered',
     items: [
-      { name: 'Black Sport Set', image: 'https://i.pinimg.com/originals/e7/c9/84/e7c984a1f50ed80058ec0ee59256eb92.jpg' },
+      { name: 'Runner Pro Shoes', image: 'https://images.unsplash.com/photo-1719523677291-a395426c1a87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxydW5uaW5nJTIwc2hvZXMlMjBzbmVha2Vyc3xlbnwxfHx8fDE3NTk5OTg4Njh8MA&ixlib=rb-4.1.0&q=80&w=1080' },
     ]
   },
   {
@@ -31,8 +31,8 @@ const ORDERS = [
     total: 128,
     status: 'Delivered',
     items: [
-      { name: 'Blue Pilates Set', image: 'https://i.pinimg.com/originals/9a/84/3c/9a843c6bfc3a09179960edafd3acf250.jpg' },
-      { name: 'Zen Yoga Set', image: 'https://i.pinimg.com/originals/38/f0/a2/38f0a256324e07d0e9d1a5aa8fcd06c1.jpg' },
+      { name: 'Sport Backpack', image: 'https://images.unsplash.com/photo-1733744578226-a85ec9830e87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBhY2Nlc3NvcmllcyUyMGJhZ3xlbnwxfHx8fDE3NjAwOTEyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080' },
+      { name: 'Training Tank', image: 'https://images.unsplash.com/photo-1643622782660-30dedcd8d75a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjbG90aGluZyUyMGFwcGFyZWx8ZW58MXx8fHwxNzYwMTExNTM5fDA&ixlib=rb-4.1.0&q=80&w=1080' },
     ]
   },
 ];

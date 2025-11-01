@@ -9,66 +9,66 @@ interface CatalogProps {
 const PRODUCTS: Product[] = [
   {
     id: 1,
-    name: 'Yellow Set',
+    name: 'Performance Leggings',
     price: 89,
-    image: 'https://i.pinimg.com/originals/4d/ac/68/4dac68e6a03480e00e205824328d8462.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwaW5rJTIwYWN0aXZld2VhciUyMGxlZ2dpbmdzfGVufDF8fHx8MTc2MDExMzI5MXww&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Women',
     colors: ['#C8FF4D', '#000000', '#8B4513']
   },
   {
     id: 2,
-    name: 'Blue Pilates Set',
+    name: 'Soft Ribbed Bra',
     price: 68,
-    image: 'https://i.pinimg.com/originals/9a/84/3c/9a843c6bfc3a09179960edafd3acf250.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1622866654030-fb0958200023?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBqYWNrZXQlMjBob29kaWV8ZW58MXx8fHwxNzYwMTExNTQwfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Women',
     colors: ['#FFFFFF', '#C8FF4D', '#000000']
   },
   {
     id: 3,
-    name: 'Black Sport Set',
+    name: 'Cloud Sneakers',
     price: 159,
-    image: 'https://i.pinimg.com/originals/e7/c9/84/e7c984a1f50ed80058ec0ee59256eb92.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1719523677291-a395426c1a87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxydW5uaW5nJTIwc2hvZXMlMjBzbmVha2Vyc3xlbnwxfHx8fDE3NTk5OTg4Njh8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Shoes',
     colors: ['#FFFFFF', '#000000', '#C8FF4D']
   },
   {
     id: 4,
-    name: 'Athleisure Collection',
+    name: 'Flow Tank Top',
     price: 49,
-    image: 'https://i.pinimg.com/originals/74/a3/a1/74a3a13761eeb92049e47a52559307c4.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1643622782660-30dedcd8d75a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjbG90aGluZyUyMGFwcGFyZWx8ZW58MXx8fHwxNzYwMTExNTM5fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Women',
     colors: ['#FFFFFF', '#C8FF4D', '#FFB6C1']
   },
   {
     id: 5,
-    name: 'Sport Chic Set',
+    name: 'Studio Tote',
     price: 79,
-    image: 'https://i.pinimg.com/originals/3c/5d/0c/3c5d0cf06d117644bdc3b50d096e45df.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1733744578226-a85ec9830e87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBhY2Nlc3NvcmllcyUyMGJhZ3xlbnwxfHx8fDE3NjAwOTEyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Accessories',
     colors: ['#000000', '#C8FF4D', '#E8E8E8']
   },
   {
     id: 6,
-    name: 'Organic Cotton Set',
+    name: 'Luxe Yoga Mat',
     price: 89,
-    image: 'https://i.pinimg.com/originals/b8/55/c5/b855c546b47bb7f3779119bd5923e9e6.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1655943508401-5f1e2cce820e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx5b2dhJTIwd29tYW4lMjBtZWRpdGF0aW9ufGVufDF8fHx8MTc2MDAyNzY4N3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Accessories',
     colors: ['#8B4789', '#C8FF4D', '#000000']
   },
   {
     id: 7,
-    name: 'Performance Gym Set',
+    name: 'Seamless Set',
     price: 128,
-    image: 'https://i.pinimg.com/originals/47/6e/42/476e42f85fdfe39644a5038b0ff5b251.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmZW1pbmluZSUyMGF0aGxldGljJTIwd2VhcnxlbnwxfHx8fDE3NjAxMTMyOTB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Women',
     colors: ['#C8FF4D', '#000000', '#C8B6E2']
   },
   {
     id: 8,
-    name: 'Zen Yoga Set',
+    name: 'High Rise Shorts',
     price: 58,
-    image: 'https://i.pinimg.com/originals/38/f0/a2/38f0a256324e07d0e9d1a5aa8fcd06c1.jpg',
-    category: 'Sets',
+    image: 'https://images.unsplash.com/photo-1661241147413-0ec0749ac917?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhdGhsZXRpYyUyMHdvbWFuJTIwcnVubmluZ3xlbnwxfHx8fDE3NjAwMzE5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Women',
     colors: ['#000000', '#C8FF4D', '#FFFFFF']
   }
 ];
@@ -76,7 +76,7 @@ const PRODUCTS: Product[] = [
 export function Catalog({ onNavigate }: CatalogProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   
-  const categories = ['All', 'Sets'];
+  const categories = ['All', 'Men', 'Women', 'Shoes', 'Accessories'];
   
   const filteredProducts = selectedCategory === 'All' 
     ? PRODUCTS 
